@@ -169,7 +169,7 @@ function HomePage() {
     {
       icon: "03",
       title: "Outreach, drafted for your approval",
-      desc: "When you need to reach out, the assistant drafts it and stops. You edit or approve. It does not send a campaign while you are away from the desk.",
+      desc: "When you need to reach out, the assistant drafts it and stops. You edit or approve. It does not send a campaign while you are away.",
     },
   ];
 
@@ -277,7 +277,7 @@ function HomePage() {
             <h1 className="hero-title">AI ASSISTANTS<br /><span className="hero-accent">FOR ONE JOB EACH</span></h1>
           </FadeIn>
           <FadeIn delay={0.3}>
-            <p className="hero-lead">Mars Designs sets up, configures, and runs AI assistants built on Grok Bots. Each one takes one back-office job — your inbox sorted and drafted, dead estimates followed up, or outreach drafted for your approval — and waits until you approve.</p>
+            <p className="hero-lead">Mars Designs sets up, configures, and runs AI assistants. Each one takes one back-office job — your inbox sorted and drafted, dead estimates followed up, or outreach drafted for your approval — and waits until you approve.</p>
           </FadeIn>
           <FadeIn delay={0.45}>
             <div className="cta-row">
