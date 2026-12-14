@@ -236,12 +236,6 @@ function HomePage() {
     { num: "03", title: "Monitoring & Iteration", desc: "Track your brand's AI citation rate across platforms. Monthly reports showing where you appear, where you don't, and what we're doing about it.", note: "Monthly AEO Reports" },
   ];
 
-  const aeoStats = [
-    { value: "25%", label: "Of search shifting to AI by 2026" },
-    { value: "60%", label: "Of Google searches end zero-click" },
-    { value: "800M+", label: "People asking AI for help" },
-  ];
-
   const industries = ["Salons & Spas", "Restaurants", "Boutiques", "Custom Furniture", "Home Decor", "Fitness Studios", "Dental / Medical", "Cleaning Services", "Real Estate", "Legal Practices", "Consulting Firms", "Retail Shops"];
 
   const submitLabel = formStatus === "sending"
@@ -301,7 +295,7 @@ function HomePage() {
               <div>
                 <SectionTitle label="Who we are" title="NOT ANOTHER TECH CONSULTANCY" align="left" />
                 <p style={{ fontSize: 16, lineHeight: 1.8, color: TEXT, marginBottom: 20 }}>MARS Designs is a translator — taking the most transformative technology of the decade and making it accessible, practical, and profitable for the businesses that form the backbone of the American economy.</p>
-                <p style={{ fontSize: 16, lineHeight: 1.8, color: MUTED, marginBottom: 32 }}>While 68% of U.S. small businesses report using AI, only about 10% have achieved real, production-level integration. That gap — between "I signed up for Grok" and "AI is saving me 60 hours a month" — is where we live.</p>
+                <p style={{ fontSize: 16, lineHeight: 1.8, color: MUTED, marginBottom: 32 }}>Built for shops that use little or no AI yet. We start with one back-office job that eats hours or lets leads slip, and set up one assistant to take it. You approve everything before it goes out.</p>
                 <div className="grid-values">
                   {[{ title: "Clarity", desc: "Plain language. No jargon." }, { title: "Ownership", desc: "You own everything we build." }, { title: "Measurable", desc: "Every project tied to ROI." }, { title: "Integrity", desc: "We recommend what works." }].map((v) => (
                     <div key={v.title} style={{ padding: 16, border: `1px solid ${ACCENT}15`, borderLeft: `2px solid ${ACCENT}` }}>
@@ -499,19 +493,9 @@ function HomePage() {
               </FadeIn>
             ))}
           </div>
-          <FadeIn delay={0.2}>
-            <div className="grid-3" style={{ marginBottom: 24 }}>
-              {aeoStats.map((s) => (
-                <div key={s.label} style={{ textAlign: "center", padding: 20, border: `1px solid ${ACCENT}12` }}>
-                  <div style={{ fontSize: 32, fontFamily: "'Orbitron', sans-serif", fontWeight: 900, color: "#FFF", lineHeight: 1 }}>{s.value}</div>
-                  <div style={{ fontSize: 11, color: MUTED, letterSpacing: 2, marginTop: 6, textTransform: "uppercase" }}>{s.label}</div>
-                </div>
-              ))}
-            </div>
-          </FadeIn>
           <FadeIn delay={0.3}>
             <div style={{ textAlign: "center", padding: 20, border: `1px dashed ${ACCENT}15` }}>
-              <p style={{ fontSize: 14, color: "#999", lineHeight: 1.7, margin: 0 }}>Traditional SEO gets you ranked on page 1. AEO gets you <span style={{ color: ACCENT, fontWeight: 700 }}>cited as the answer</span> when people ask AI for help. If your competitors optimize for AI search and you don't, you become invisible in the channel that's growing fastest.</p>
+              <p style={{ fontSize: 14, color: "#999", lineHeight: 1.7, margin: 0 }}>Traditional SEO gets you ranked on page 1. AEO gets you <span style={{ color: ACCENT, fontWeight: 700 }}>cited as the answer</span> when people ask AI for help. If your competitors optimize for AI search and you don't, you can be missing from the answers customers read.</p>
             </div>
           </FadeIn>
         </div>
